@@ -6,6 +6,7 @@ This project is developed as part of an industry-oriented Machine Learning inter
 The project uses the Brazilian E-Commerce Public Dataset by Olist to understand customer purchasing behavior and develop machine learning solutions that support customer retention, segmentation, and personalized recommendations.
 
 Project Objectives
+
 Analyze e-commerce customer and order data
 Perform data preprocessing and exploratory data analysis
 Develop RFM (Recency, Frequency, Monetary) customer analytics
@@ -16,6 +17,7 @@ Evaluate machine learning models using appropriate metrics
 Generate actionable business insights
 Prepare outputs for integration into an interactive dashboard
 Modules Covered
+
 Module 1 — Data Engineering & ETL
 Dataset loading and integration
 Data cleaning
@@ -23,27 +25,33 @@ Handling missing values
 Data type conversion
 Merging relevant Olist datasets
 Preparation of an analysis-ready dataset
+
 Module 2 — Customer Analytics & RFM
+
 Customer-level transaction analysis
 Recency calculation
 Frequency calculation
 Monetary value calculation
 RFM scoring
 Customer behavior analysis
+
 Module 3 — Customer Segmentation
+
 Customer feature engineering
 Behavioral segmentation
 Cluster-based customer grouping
 Segment interpretation
 Business recommendations for different customer groups
+
 Technology Stack
+
 Python
 Pandas
 NumPy
 Matplotlib
 Seaborn
 Scikit-learn
-Jupyter Notebook / Google Colab
+Google Colab
 Git & GitHub
 Dataset
 
